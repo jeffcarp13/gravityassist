@@ -17,7 +17,7 @@
   --blue: #7fa4d8;
   --blue-deep: #2b5797;
   --on-dark-muted: #c8c8cc;
-  /* A small accent: brand yellow, for the keyboard focus ring and skip link. Main buttons are white with blue words. */
+  /* A small accent: brand yellow, for the keyboard focus ring. Main buttons are white with blue words. */
   --yellow: #f6c13c;
 
   --h1: 2.25rem; --h2: 1.5rem; --h3: 1.125rem; --body: 1rem;
@@ -46,8 +46,6 @@ a { color: inherit; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 8px; }
 .hero :focus-visible { outline-color: var(--yellow); }
 main:focus { outline: none; }
-.skip { position: absolute; left: 16px; top: -80px; z-index: 9; background: var(--yellow); color: var(--ink); padding: 12px 16px; border-radius: var(--round-button); }
-.skip:focus { top: 16px; }
 
 .in { padding-inline: var(--edge); }
 
