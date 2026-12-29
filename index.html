@@ -1,502 +1,239 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gravity Assist Studio</title>
-  <meta name="description" content="Gravity Assist is an interactive experience studio creating large-scale, interactive works that feel both larger than life and extremely personal.">
-  <link rel="icon" type="image/png" href="images/gravityassist/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;700&family=Barlow:wght@300;400;500;700&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="images/gravityassist/hero/divine-hand-hero.jpg" media="(min-width:561px)">
-  <link rel="preload" as="image" href="images/gravityassist/hero/divine-hand-hero-phone.jpg" media="(max-width:560px)">
-  <link rel="stylesheet" href="css/gravityassist.css?v=20261030e">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// Older links and QR codes, such as /#support, belong to the page that used to be here. Send them to its new address.
+if (/^#(support|join|progress|vision|experience|inspiration|illusions)$/.test(location.hash)) location.replace("/thedivinehand/" + location.hash);
+</script>
+<title>Gravity Assist | Pick up speed. Reach new heights.</title>
+<meta name="description" content="Gravity Assist designs and builds custom software that helps your business pick up speed and reach new heights.">
+<meta name="theme-color" content="#2d3e50">
+<link rel="canonical" href="https://gravityassist.studio/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravity Assist">
+<meta property="og:url" content="https://gravityassist.studio/">
+<meta property="og:title" content="Pick up speed. Reach new heights.">
+<meta property="og:description" content="Custom software, designed and built by Gravity Assist.">
+<meta property="og:image" content="https://gravityassist.studio/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gravity Assist. Pick up speed. Reach new heights. A streak of light swings past a blue planet.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preload" href="fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<!-- Icons: Lucide, ISC license, see icons-license.txt -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-radio-tower" viewBox="0 0 24 24"><path d="M4.9 16.1C1 12.2 1 5.8 4.9 1.9" /><path d="M7.8 4.7a6.14 6.14 0 0 0-.8 7.5" /><circle cx="12" cy="9" r="2" /><path d="M16.2 4.8c2 2 2.26 5.11.8 7.47" /><path d="M19.1 1.9a9.96 9.96 0 0 1 0 14.1" /><path d="M9.5 18h5" /><path d="m8 22 4-11 4 11" /></symbol>
+  <symbol id="i-landmark" viewBox="0 0 24 24"><path d="M10 18v-7" /><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /><path d="M14 18v-7" /><path d="M18 18v-7" /><path d="M3 22h18" /><path d="M6 18v-7" /></symbol>
+  <symbol id="i-shopping-cart" viewBox="0 0 24 24"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" /><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" /><circle cx="18" cy="20" r="2" /><circle cx="8" cy="20" r="2" /></symbol>
+  <symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" /><path d="M15 18H9" /><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" /><circle cx="17" cy="18" r="2" /><circle cx="7" cy="18" r="2" /></symbol>
+  <symbol id="i-siren" viewBox="0 0 24 24"><path d="M7 18v-6a5 5 0 1 1 10 0v6" /><path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z" /><path d="M21 12h1" /><path d="M18.5 4.5 18 5" /><path d="M2 12h1" /><path d="M12 2v1" /><path d="m4.929 4.929.707.707" /><path d="M12 12v6" /></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></symbol>
+  <symbol id="i-app-window" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="M14 4v4" /><path d="M18 4v4" /><path d="M2 8h20" /></symbol>
+  <symbol id="i-smartphone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /><path d="M12 18h.01" /></symbol>
+  <symbol id="i-layout-dashboard" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1" /><rect width="7" height="5" x="14" y="3" rx="1" /><rect width="7" height="9" x="14" y="12" rx="1" /><rect width="7" height="5" x="3" y="16" rx="1" /></symbol>
+  <symbol id="i-chart-line" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="m19 9-5 5-4-4-3 3" /></symbol>
+  <symbol id="i-shopping-bag" viewBox="0 0 24 24"><path d="M16 10a4 4 0 0 1-8 0" /><path d="M3.103 6.034h17.794" /><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z" /></symbol>
+  <symbol id="i-map-pinned" viewBox="0 0 24 24"><path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0" /><path d="M4.474 15h-.197a1 1 0 0 0-.969.753l-1.097 4.35a1.5 1.5 0 0 0 1.444 1.898L20.344 22a1.5 1.5 0 0 0 1.446-1.897l-1.098-4.35a1 1 0 0 0-.969-.753h-.197" /><circle cx="12" cy="8" r="2" /></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9" /></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /><circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /><circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /><circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /><circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></symbol>
+  <symbol id="i-pencil-ruler" viewBox="0 0 24 24"><path d="M13 7 8.7 2.7a2.41 2.41 0 0 0-3.4 0L2.7 5.3a2.41 2.41 0 0 0 0 3.4L7 13" /><path d="m8 6 2-2" /><path d="m18 16 2-2" /><path d="m17 11 4.3 4.3c.94.94.94 2.46 0 3.4l-2.6 2.6c-.94.94-2.46.94-3.4 0L11 17" /><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /><path d="m15 5 4 4" /></symbol>
+  <symbol id="i-code-xml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4" /><path d="m6 8-4 4 4 4" /><path d="m14.5 4-5 16" /></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" /><path d="M12 19V5" /></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to the main text</a>
+<main id="main" tabindex="-1">
 
-  <div class="ga-page">
-
-  <a href="#top" class="ga-skip">top of page</a>
-
-  <div class="ga-topbar" id="top">
-    <div class="ga-topbar-inner">
-      <a href="#support" class="ga-topbar-cta" style="display:none">Support the Project</a>
-      <a href="https://www.instagram.com/thedivinehandsculpture/" class="ga-topbar-ig" target="_blank" rel="noopener" aria-label="The Divine Hand on Instagram">
-        <svg xmlns="http://www.w3.org/2000/svg" width="31" height="31" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-        </svg>
-      </a>
-      <div class="ga-topbar-title">The Divine Hand</div>
-      <div class="ga-topbar-sub">Burning Man, 2026</div>
-    </div>
+<section class="hero" id="hero">
+  <img class="planet" src="planet.jpg" width="1500" height="1500" alt="" fetchpriority="high">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <header class="in">
+    <a class="brand" href="#main"><img src="logo.png" width="56" height="56" alt="">Gravity Assist</a>
+    <nav aria-label="Main">
+      <a href="#services">What We Build</a>
+      <a href="#how">How We Work</a>
+      <a href="#about">About</a>
+      <a href="#solutions">Solutions</a>
+      <a class="nav-button" href="#contact">Get in Touch</a>
+    </nav>
+  </header>
+  <div class="in words">
+    <h1><span>Pick up speed.</span> <span>Reach new heights.</span></h1>
+    <p>We design and build custom software that helps your business grow.</p>
+    <a class="button" href="#contact">Get in Touch</a>
   </div>
+</section>
 
-  <section class="ga-hero">
-    <div class="ga-hero-frame">
-      <video class="ga-hero-image" id="gaHeroVideo" autoplay muted loop playsinline preload="auto" aria-label="Drone view circling The Divine Hand on the Playa at Burning Man"></video>
-      <script>
-        (function(){
-          var v=document.getElementById('gaHeroVideo');
-          var m=window.matchMedia('(max-width:560px)');
-          function set(){
-            var base='images/gravityassist/hero/divine-hand-hero'+(m.matches?'-phone':'');
-            v.poster=base+'.jpg';
-            v.src=base+'.mp4';
-          }
-          set();
-          m.addEventListener('change',set);
-        })();
-      </script>
-    </div>
-    <p class="ga-hero-credit">Video by <a href="https://www.instagram.com/espressobuzz/" target="_blank" rel="noopener">@espressobuzz</a></p>
+<section class="trust in" aria-label="Industries we know">
+  <p>Experience in</p>
+  <ul><li><svg class="icon" aria-hidden="true"><use href="#i-radio-tower"/></svg>Telecom</li><li><svg class="icon" aria-hidden="true"><use href="#i-landmark"/></svg>Finance</li><li><svg class="icon" aria-hidden="true"><use href="#i-shopping-cart"/></svg>Online Retail</li><li><svg class="icon" aria-hidden="true"><use href="#i-graduation-cap"/></svg>Education</li><li><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg>Transportation</li><li><svg class="icon" aria-hidden="true"><use href="#i-siren"/></svg>Public Safety</li><li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>Defense</li></ul>
+</section>
 
-    <div class="ga-hero-text">
-      <h1 class="ga-title">The Divine Hand</h1>
-      <p class="ga-subtitle">An Interactive Sculpture</p>
-      <p class="ga-eyebrow-sub">Burning Man, 2026</p>
-    </div>
+<section class="services in" id="services">
+  <h2>What We Build</h2>
+  <ul>
+    <li><img src="photos/web.jpg" width="840" height="560" loading="lazy" alt="A laptop on a white desk showing lines of code"><h3><svg class="icon" aria-hidden="true"><use href="#i-app-window"/></svg>Web Apps</h3><p>Tools your people and customers open in a browser.</p></li>
+    <li><img src="photos/mobile.jpg" width="840" height="560" loading="lazy" alt="A hand holding a phone with charts in an app"><h3><svg class="icon" aria-hidden="true"><use href="#i-smartphone"/></svg>Mobile Apps</h3><p>For iPhone and Android, wherever people are.</p></li>
+    <li><img src="photos/dashboards.jpg" width="840" height="560" loading="lazy" alt="A dark screen with several live charts"><h3><svg class="icon" aria-hidden="true"><use href="#i-layout-dashboard"/></svg>Dashboards</h3><p>The numbers that matter, on one screen.</p></li>
+    <li><img src="photos/charts.jpg" width="840" height="560" loading="lazy" alt="A close view of small line charts on a screen"><h3><svg class="icon" aria-hidden="true"><use href="#i-chart-line"/></svg>Data Visualization</h3><p>Charts that show what is changing, and why.</p></li>
+    <li><img src="photos/stores.jpg" width="840" height="560" loading="lazy" alt="A payment card held up to a card reader"><h3><svg class="icon" aria-hidden="true"><use href="#i-shopping-bag"/></svg>Online Stores</h3><p>Shopping and checkout that people finish.</p></li>
+    <li><img src="photos/maps.jpg" width="840" height="560" loading="lazy" alt="City lights across Earth at night, seen from space"><h3><svg class="icon" aria-hidden="true"><use href="#i-map-pinned"/></svg>Maps and Live Data</h3><p>See what is happening as it happens.</p></li>
+    <li><img src="photos/cloud.jpg" width="840" height="560" loading="lazy" alt="Rows of blue network cables in a data center"><h3><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg>Cloud Platforms</h3><p>One system for the whole company, open from anywhere.</p></li>
+    <li><img src="photos/design.jpg" width="840" height="560" loading="lazy" alt="Color swatches fanned out in a full circle"><h3><svg class="icon" aria-hidden="true"><use href="#i-palette"/></svg>Design Systems</h3><p>One look and feel across everything you make.</p></li>
+  </ul>
+</section>
 
-    <div class="ga-progress-group" style="display:none">
-      <div class="ga-progress-pills">
-        <a href="#support" class="ga-progress-pill">Support the Project</a>
-      </div>
-    </div>
-  </section>
+<section class="how in" id="how">
+  <h2>How We Work</h2>
+  <ol>
+    <li><h3><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>Discovery</h3><p>We talk with the people who will use it and map how the work gets done today. You get a written plan with goals, scope and cost.</p></li>
+    <li><h3><svg class="icon" aria-hidden="true"><use href="#i-pencil-ruler"/></svg>Design</h3><p>We sketch the screens, then build a clickable prototype. Your people try it, and we fix what confuses them before writing code.</p></li>
+    <li><h3><svg class="icon" aria-hidden="true"><use href="#i-code-xml"/></svg>Development</h3><p>We build in short rounds and show you working software at the end of each one. You choose what comes next.</p></li>
+    <li><h3><svg class="icon" aria-hidden="true"><use href="#i-rocket"/></svg>Launch</h3><p>We move your data, train your people and go live. Then we watch how it runs, fix problems and plan improvements.</p></li>
+  </ol>
+</section>
 
-  <section class="ga-section" id="vision">
-    <div class="ga-narrow ga-image-first">
-      <h2 class="ga-h2">The Vision</h2>
-      <div class="ga-split ga-split-reverse">
-        <img src="images/gravityassist/vision-hand.jpg" alt="The Divine Hand standing on the Playa under a blue sky">
-        <p>The Divine Hand is a monumental, reflective sculpture that hovers seven feet above the ground and releases a radiant column of light and a one-of-a-kind whispered message when you step beneath it. It is an awe-inspiring, deeply personal encounter designed for Burning Man 2026 and a traveling tour beyond, blending monumental form with intimate meaning to remind each visitor that the universe sees them, knows them, and has a personal message for them.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="ga-section ga-section-alt" id="experience">
-    <div class="ga-narrow ga-image-first">
-      <h2 class="ga-h2">The Experience</h2>
-      <div class="ga-split">
-        <p>As you walk beneath the floating chrome hand, a motion-triggered beam ignites and bathes you in light; a touchpad invites you to enter your birth date and time, and the system reaches into live star charts to place you on your journey and surface the words you most need to hear. In real time, a song is selected for you with lyrics that embody that message. The song is then played for you, and you alone via parametric speakers, beaming the sound directly to you, between your ears only, while those around you hear nothing. One audience only. Technology orchestrated in a way that turns a simple step forward into a private moment of alignment.</p>
-        <img src="images/gravityassist/music.png" alt="Participant under the Divine Hand">
-      </div>
-    </div>
-  </section>
-
-  <section class="ga-section" id="inspiration">
-    <div class="ga-narrow ga-image-first">
-      <h2 class="ga-h2">The Inspiration</h2>
-      <div class="ga-split ga-split-reverse">
-        <img src="images/gravityassist/playa.jpg" alt="Black Rock Desert Playa">
-        <p>At Burning Man, we're all seekers. We don't show up to find what we want; we come open to what we might need, walking through the dust with eyes ready for small alignments and odd little messages. This project uses the timeless symbol of the outstretched hand, compassion in an open palm, guidance from above. The experience fuses that with a beam of light as a metaphor for clarity and energy, inviting each wanderer to step beneath it and touch that fleeting instant when transcendence feels close enough to hold.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="ga-section ga-section-alt" id="illusions">
-    <div class="ga-narrow">
-      <h2 class="ga-h2">The 4 Illusions</h2>
-      <p class="ga-lead">Delivering this magical experience requires the technology be obfuscated, the interaction be seamless, and 4 key illusions be orchestrated in unison:</p>
-
-      <h3 class="ga-h3">Weightless Levitation</h3>
-      <p>The hand must look massive, mirror-bright, metal, and undeniably solid, while actually being feather-light and safely supported. We're prototyping several concealment strategies in parallel: (1) a cluster of ultra-thin, highly reflective columns that visually disappear into the environment; (2) a primary support hidden inside the beam of light so the eye reads "floating"; (3) a counter-levered arm with its base set several feet away so the support line is outside the viewer's attention; and (4) edge-mounted clear acrylic (or other transparent structural composites) that behave like "invisible glass." Candidate materials must be strong, UV and Playa resistant, and either transparent or mirror finished to vanish under lighting cues.</p>
-
-      <hr class="ga-divider">
-
-      <h3 class="ga-h3">Surprise Interactivity</h3>
-      <p>The piece should first read as a static, contemplative sculpture, then delight by coming alive. Presence sensors and carefully tuned delays will bring lighting up only as participants cross an invisible threshold, guiding them beneath the hand without signage or instruction. Subtle idle animations prevent "dead art," while timed fades, beam blooms, and hush to reveal audio moments create an arc from curiosity to discovery to engagement.</p>
-
-      <hr class="ga-divider">
-
-      <h3 class="ga-h3">Personalized Message</h3>
-      <p>Every encounter is unique. A touchpad invites visitors to enter birth date and time; the system then queries live star charts (via satellite link) to place each participant on their current journey and generate a short set of interpretive themes and keywords. Those themes drive a lyric selection engine that searches a song with lines that embody the message the visitor most needs. The result is a concise, poetic affirmation that is personal, contextual, timely, and never repeated.</p>
-
-      <hr class="ga-divider">
-
-      <h3 class="ga-h3">Single-Audience Sound</h3>
-      <p>To preserve the intimacy of the message, directional parametric speakers project audio down a tight beam to a narrow column directly beneath the hand. Step into the beam and the music and words are "inside your head"; step out and the sound vanishes. Nearby observers experience the light and presence but not the private transmission, ensuring each encounter remains a one-person revelation: unshared, unspoiled, and unforgettable.</p>
-    </div>
-  </section>
-
-  <section class="ga-section" id="progress">
-    <div class="ga-progress-wrap">
-      <h2 class="ga-h2">Latest Progress</h2>
-      <p class="ga-lead">Follow along on <a class="ga-progress-link" href="https://www.instagram.com/thedivinehandsculpture/" target="_blank" rel="noopener"><svg class="ga-inline-ig" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>@thedivinehandsculpture</a> for real-time updates from the studio.</p>
-      <div class="ga-carousel" id="gaCarousel">
-        <button class="ga-carousel-btn ga-carousel-prev" type="button" aria-label="Previous">&lsaquo;</button>
-        <div class="ga-carousel-track" id="gaCarouselTrack">
-          <a class="ga-carousel-slide" href="https://www.instagram.com/thedivinehandsculpture/" target="_blank" rel="noopener"><img src="images/gravityassist/progress/9.jpg" alt="Progress post 9" loading="lazy"></a>
-          <a class="ga-carousel-slide" href="https://www.instagram.com/thedivinehandsculpture/" target="_blank" rel="noopener"><img src="images/gravityassist/progress/10.jpg" alt="Progress post 10" loading="lazy"></a>
-          <a class="ga-carousel-slide" href="https://www.instagram.com/thedivinehandsculpture/" target="_blank" rel="noopener"><img src="images/gravityassist/progress/7.png" alt="Progress post 7" loading="lazy"></a>
-          <a class="ga-carousel-slide" href="https://www.instagram.com/thedivinehandsculpture/" target="_blank" rel="noopener"><img src="images/gravityassist/progress/8.png" alt="Progress post 8" loading="lazy"></a>
-          <a class="ga-carousel-slide" href="https://www.instagram.com/thedivinehandsculpture/" target="_blank" rel="noopener"><img src="images/gravityassist/progress/1.png" alt="Progress post 1" loading="lazy"></a>
-          <a class="ga-carousel-slide" href="https://www.instagram.com/thedivinehandsculpture/" target="_blank" rel="noopener"><img src="images/gravityassist/progress/2.png" alt="Progress post 2" loading="lazy"></a>
-          <a class="ga-carousel-slide" href="https://www.instagram.com/thedivinehandsculpture/" target="_blank" rel="noopener"><img src="images/gravityassist/progress/3.png" alt="Progress post 3" loading="lazy"></a>
-          <a class="ga-carousel-slide" href="https://www.instagram.com/thedivinehandsculpture/" target="_blank" rel="noopener"><img src="images/gravityassist/progress/4.png" alt="Progress post 4" loading="lazy"></a>
-          <a class="ga-carousel-slide" href="https://www.instagram.com/thedivinehandsculpture/" target="_blank" rel="noopener"><img src="images/gravityassist/progress/5.png" alt="Progress post 5" loading="lazy"></a>
-        </div>
-        <button class="ga-carousel-btn ga-carousel-next" type="button" aria-label="Next">&rsaquo;</button>
-      </div>
-    </div>
-  </section>
-
-  <section class="ga-section" id="support" style="display:none">
-    <div class="ga-fund-wrap">
-      <h2 class="ga-h2">What We Still Need</h2>
-      <p class="ga-fund-intro">The Divine Hand is a sum of its parts: every bolt, every beam, every gallon of chrome. Below are the pieces we still need to bring it to life. Claim one, and you become part of the story of how this thing gets made. Your name will live with the piece you funded.</p>
-
-      <p class="ga-fund-closing ga-fund-closing-repeat">Not drawn to a specific piece?<br>We appreciate you contributing whatever you can,<br><a href="https://donate.stripe.com/4gMdRa3Il4yQ5ThdZjdZ600" target="_blank" rel="noopener">$25</a>, <a href="https://donate.stripe.com/8x25kEemZ4yQ2H5bRbdZ601" target="_blank" rel="noopener">$50</a>, <a href="https://buy.stripe.com/aFa4gA3Il1mEdlJ6wRdZ602" target="_blank" rel="noopener">$100</a>, or <a href="https://donate.stripe.com/6oU4gAa6Je9q3L96wRdZ606" target="_blank" rel="noopener">any amount you choose</a>.<br>Every dollar moves the Hand closer to the Playa.</p>
-
-      <div class="ga-fund-group">
-        <div class="ga-fund-group-head">
-          <h3>The Form</h3>
-          <em>What shapes the Hand itself.</em>
-        </div>
-        <div class="ga-fund-grid">
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="layers" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$1,500</span>
-            </div>
-            <h4 class="ga-fund-name">Styrofoam Blocks</h4>
-            <p class="ga-fund-desc">Five massive 4x4x8 ft styrofoam blocks: the raw material from which the Hand is carved.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="wrench" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$500</span>
-            </div>
-            <h4 class="ga-fund-name">Sculpting Tools</h4>
-            <p class="ga-fund-desc">Reciprocating saws, drills, foam carving tools, and more: the instruments that shape the Hand's form.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="warehouse" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$2,400</span>
-            </div>
-            <h4 class="ga-fund-name">Studio Space</h4>
-            <p class="ga-fund-desc">The Austin workspace where the Hand takes shape: covered, powered, and private enough for a sculpture to grow.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="flame" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$500</span>
-            </div>
-            <h4 class="ga-fund-name">Welding Services</h4>
-            <p class="ga-fund-desc">Professional welding to fuse the steel skeleton that supports the Hand from within.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="frame" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$600</span>
-            </div>
-            <h4 class="ga-fund-name">Steel &amp; PVC Frame</h4>
-            <p class="ga-fund-desc">The internal armature: the skeleton the foam core wraps around to give the Hand its strength.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="spray-can" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$200</span>
-            </div>
-            <h4 class="ga-fund-name">Expanding Foam Filler</h4>
-            <p class="ga-fund-desc">Expanding spray foam that seals the frame into the styrofoam core, binding bone to flesh.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="shapes" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$300</span>
-            </div>
-            <h4 class="ga-fund-name">Sculpting Clay</h4>
-            <p class="ga-fund-desc">Lightweight clay molded over the foam: the fine-detail skin that brings each fingertip and knuckle alive.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-        </div>
-      </div>
-
-      <p class="ga-fund-closing ga-fund-closing-repeat">Not drawn to a specific piece?<br>We appreciate you contributing whatever you can,<br><a href="https://donate.stripe.com/4gMdRa3Il4yQ5ThdZjdZ600" target="_blank" rel="noopener">$25</a>, <a href="https://donate.stripe.com/8x25kEemZ4yQ2H5bRbdZ601" target="_blank" rel="noopener">$50</a>, <a href="https://buy.stripe.com/aFa4gA3Il1mEdlJ6wRdZ602" target="_blank" rel="noopener">$100</a>, or <a href="https://donate.stripe.com/6oU4gAa6Je9q3L96wRdZ606" target="_blank" rel="noopener">any amount you choose</a>.<br>Every dollar moves the Hand closer to the Playa.</p>
-
-      <div class="ga-fund-group">
-        <div class="ga-fund-group-head">
-          <h3>The Foundation</h3>
-          <em>What holds the Hand to the earth.</em>
-        </div>
-        <div class="ga-fund-grid">
-          <article class="ga-fund-card">
-            <div class="ga-fund-card-head">
-              <i data-lucide="hammer" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$700</span>
-            </div>
-            <h4 class="ga-fund-name">Steel Plates &amp; Lag Screws</h4>
-            <p class="ga-fund-desc">Diamond plate steel, structural bracing, and lag screws: the solid base that anchors the sculpture to the earth beneath it.</p>
-            <a href="https://buy.stripe.com/14AcN6diV6GYftR3kFdZ609" class="ga-fund-btn" target="_blank" rel="noopener">Sponsor This</a>
-          </article>
-          <article class="ga-fund-card">
-            <div class="ga-fund-card-head">
-              <i data-lucide="flame" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$500</span>
-            </div>
-            <h4 class="ga-fund-name">Cutting Torch Service</h4>
-            <p class="ga-fund-desc">Professional gas cutting torch work to burn precision holes for lag screws and safety bolts, and to marry the steel frame to the central mast.</p>
-            <a href="https://buy.stripe.com/eVq4gAceR0iAbdBbRbdZ60a" class="ga-fund-btn" target="_blank" rel="noopener">Sponsor This</a>
-          </article>
-          <article class="ga-fund-card">
-            <div class="ga-fund-card-head">
-              <i data-lucide="lamp-ceiling" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$300</span>
-            </div>
-            <h4 class="ga-fund-name">Perimeter Fence &amp; Lighting</h4>
-            <p class="ga-fund-desc">Fence posts, rope lighting, and electric candles that frame the sculpture and guide wanderers into its orbit.</p>
-            <a href="https://buy.stripe.com/bJebJ26Uxc1i0yX3kFdZ60b" class="ga-fund-btn" target="_blank" rel="noopener">Sponsor This</a>
-          </article>
-        </div>
-      </div>
-
-      <p class="ga-fund-closing ga-fund-closing-repeat">Not drawn to a specific piece?<br>We appreciate you contributing whatever you can,<br><a href="https://donate.stripe.com/4gMdRa3Il4yQ5ThdZjdZ600" target="_blank" rel="noopener">$25</a>, <a href="https://donate.stripe.com/8x25kEemZ4yQ2H5bRbdZ601" target="_blank" rel="noopener">$50</a>, <a href="https://buy.stripe.com/aFa4gA3Il1mEdlJ6wRdZ602" target="_blank" rel="noopener">$100</a>, or <a href="https://donate.stripe.com/6oU4gAa6Je9q3L96wRdZ606" target="_blank" rel="noopener">any amount you choose</a>.<br>Every dollar moves the Hand closer to the Playa.</p>
-
-      <div class="ga-fund-group">
-        <div class="ga-fund-group-head">
-          <h3>The Experience</h3>
-          <em>What makes the Hand come alive.</em>
-        </div>
-        <div class="ga-fund-grid">
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="volume-2" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$2,300</span>
-            </div>
-            <h4 class="ga-fund-name">Directional Sound System</h4>
-            <p class="ga-fund-desc">A Holosonics AS-24iX parametric speaker that beams each song directly between one visitor's ears, while those nearby hear only silence.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-          <article class="ga-fund-card">
-            <div class="ga-fund-card-head">
-              <i data-lucide="cpu" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$300</span>
-            </div>
-            <h4 class="ga-fund-name">The Computational Heart</h4>
-            <p class="ga-fund-desc">A Mac Mini: the brain that orchestrates sound, light, and interaction in real time, turning each footstep into a personal revelation.</p>
-            <a href="https://buy.stripe.com/eVq4gAceR0iAbdBbRbdZ60a" class="ga-fund-btn" target="_blank" rel="noopener">Sponsor This</a>
-          </article>
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="radar" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$100</span>
-            </div>
-            <h4 class="ga-fund-name">Motion Sensors &amp; Spotlights</h4>
-            <p class="ga-fund-desc">LED spotlights, presence sensors, and custom software that awaken the sculpture the moment a seeker steps near.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-          <article class="ga-fund-card">
-            <div class="ga-fund-card-head">
-              <i data-lucide="sparkles" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$500</span>
-            </div>
-            <h4 class="ga-fund-name">Responsive LED Lighting</h4>
-            <p class="ga-fund-desc">Addressable, waterproof LED strips that make the sculpture breathe with light after dark.</p>
-            <a href="https://buy.stripe.com/eVq4gAceR0iAbdBbRbdZ60a" class="ga-fund-btn" target="_blank" rel="noopener">Sponsor This</a>
-          </article>
-          <article class="ga-fund-card">
-            <div class="ga-fund-card-head">
-              <i data-lucide="tablet" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$500</span>
-            </div>
-            <h4 class="ga-fund-name">Weatherproof Touchscreen</h4>
-            <p class="ga-fund-desc">A 10-inch dustproof, waterproof touchscreen: the intimate portal where each visitor enters their birth date and time.</p>
-            <a href="https://buy.stripe.com/eVq4gAceR0iAbdBbRbdZ60a" class="ga-fund-btn" target="_blank" rel="noopener">Sponsor This</a>
-          </article>
-          <article class="ga-fund-card">
-            <div class="ga-fund-card-head">
-              <i data-lucide="satellite" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$200</span>
-            </div>
-            <h4 class="ga-fund-name">Satellite Uplink</h4>
-            <p class="ga-fund-desc">A Starlink Mini: the live connection to the sky that lets the sculpture query real-time star charts and deliver each visitor their personal message.</p>
-            <a href="https://buy.stripe.com/14A4gAbaN1mE3L97AVdZ60c" class="ga-fund-btn" target="_blank" rel="noopener">Sponsor This</a>
-          </article>
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="cable" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$200</span>
-            </div>
-            <h4 class="ga-fund-name">Cabling &amp; Connections</h4>
-            <p class="ga-fund-desc">The unseen nervous system: extension cables, ethernet, HDMI, and power lines that carry signal and current between every component.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="shield" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$100</span>
-            </div>
-            <h4 class="ga-fund-name">Sealed Electrical Enclosure</h4>
-            <p class="ga-fund-desc">A weatherproof acrylic housing that shelters the sculpture's electronics from Playa dust, wind, and desert storms.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-          <article class="ga-fund-card">
-            <div class="ga-fund-card-head">
-              <i data-lucide="zap" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$700</span>
-            </div>
-            <h4 class="ga-fund-name">Off-Grid Generator</h4>
-            <p class="ga-fund-desc">A quiet inverter generator: the steady heartbeat of power that keeps every light, sensor, and screen alive through the desert night.</p>
-            <a href="https://buy.stripe.com/14AcN6diV6GYftR3kFdZ609" class="ga-fund-btn" target="_blank" rel="noopener">Sponsor This</a>
-          </article>
-        </div>
-      </div>
-
-      <p class="ga-fund-closing ga-fund-closing-repeat">Not drawn to a specific piece?<br>We appreciate you contributing whatever you can,<br><a href="https://donate.stripe.com/4gMdRa3Il4yQ5ThdZjdZ600" target="_blank" rel="noopener">$25</a>, <a href="https://donate.stripe.com/8x25kEemZ4yQ2H5bRbdZ601" target="_blank" rel="noopener">$50</a>, <a href="https://buy.stripe.com/aFa4gA3Il1mEdlJ6wRdZ602" target="_blank" rel="noopener">$100</a>, or <a href="https://donate.stripe.com/6oU4gAa6Je9q3L96wRdZ606" target="_blank" rel="noopener">any amount you choose</a>.<br>Every dollar moves the Hand closer to the Playa.</p>
-
-      <div class="ga-fund-group">
-        <div class="ga-fund-group-head">
-          <h3>The Mirror Finish</h3>
-          <em>What turns steel into reflection.</em>
-        </div>
-        <div class="ga-fund-grid">
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="spray-can" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$300</span>
-            </div>
-            <h4 class="ga-fund-name">Automotive Primer &amp; Hardener</h4>
-            <p class="ga-fund-desc">The foundational coat that prepares every surface to receive its mirror finish.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-          <article class="ga-fund-card ga-fund-card-sponsored">
-            <div class="ga-fund-card-head">
-              <i data-lucide="gem" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$1,200</span>
-            </div>
-            <h4 class="ga-fund-name">Chrome Mirror Finish</h4>
-            <p class="ga-fund-desc">The specialty coating that transforms the sculpture into a living mirror, reflecting the Playa and its seekers back on themselves.</p>
-            <span class="ga-fund-sponsored">Sponsored</span>
-          </article>
-        </div>
-      </div>
-
-      <p class="ga-fund-closing ga-fund-closing-repeat">Not drawn to a specific piece?<br>We appreciate you contributing whatever you can,<br><a href="https://donate.stripe.com/4gMdRa3Il4yQ5ThdZjdZ600" target="_blank" rel="noopener">$25</a>, <a href="https://donate.stripe.com/8x25kEemZ4yQ2H5bRbdZ601" target="_blank" rel="noopener">$50</a>, <a href="https://buy.stripe.com/aFa4gA3Il1mEdlJ6wRdZ602" target="_blank" rel="noopener">$100</a>, or <a href="https://donate.stripe.com/6oU4gAa6Je9q3L96wRdZ606" target="_blank" rel="noopener">any amount you choose</a>.<br>Every dollar moves the Hand closer to the Playa.</p>
-
-      <div class="ga-fund-group">
-        <div class="ga-fund-group-head">
-          <h3>The Journey to the Playa</h3>
-          <em>What gets the Hand home.</em>
-        </div>
-        <div class="ga-fund-grid">
-          <article class="ga-fund-card">
-            <div class="ga-fund-card-head">
-              <i data-lucide="forklift" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$500</span>
-            </div>
-            <h4 class="ga-fund-name">Forklift Rental</h4>
-            <p class="ga-fund-desc">A variable-reach forklift to lift the finished sculpture onto the transport truck without a scratch.</p>
-            <a href="https://buy.stripe.com/eVq4gAceR0iAbdBbRbdZ60a" class="ga-fund-btn" target="_blank" rel="noopener">Sponsor This</a>
-          </article>
-          <article class="ga-fund-card">
-            <div class="ga-fund-card-head">
-              <i data-lucide="truck" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$3,500</span>
-            </div>
-            <h4 class="ga-fund-name">Transport Truck</h4>
-            <p class="ga-fund-desc">Truck rental to carry the sculpture from the Austin studio to its home on the Playa.</p>
-            <a href="https://buy.stripe.com/00wfZi3Ile9qgxV9J3dZ607" class="ga-fund-btn" target="_blank" rel="noopener">Sponsor This</a>
-          </article>
-          <article class="ga-fund-card">
-            <div class="ga-fund-card-head">
-              <i data-lucide="fuel" class="ga-fund-icon"></i>
-              <span class="ga-fund-cost">$700</span>
-            </div>
-            <h4 class="ga-fund-name">Fuel to the Playa</h4>
-            <p class="ga-fund-desc">Diesel to haul the sculpture across the desert from the studio to Black Rock City.</p>
-            <a href="https://buy.stripe.com/14AcN6diV6GYftR3kFdZ609" class="ga-fund-btn" target="_blank" rel="noopener">Sponsor This</a>
-          </article>
-        </div>
-      </div>
-
-      <p class="ga-fund-closing">Not drawn to a specific piece?<br>We appreciate you contributing whatever you can,<br><a href="https://donate.stripe.com/4gMdRa3Il4yQ5ThdZjdZ600" target="_blank" rel="noopener">$25</a>, <a href="https://donate.stripe.com/8x25kEemZ4yQ2H5bRbdZ601" target="_blank" rel="noopener">$50</a>, <a href="https://buy.stripe.com/aFa4gA3Il1mEdlJ6wRdZ602" target="_blank" rel="noopener">$100</a>, or <a href="https://donate.stripe.com/6oU4gAa6Je9q3L96wRdZ606" target="_blank" rel="noopener">any amount you choose</a>.<br>Every dollar moves the Hand closer to the Playa.</p>
-    </div>
-  </section>
-
-  <section class="ga-section" id="join">
-    <div class="ga-narrow">
-      <h2 class="ga-h2">Join the Project</h2>
-      <p>If you're an experienced fundraiser, welder, fabricator, rigger, electrician, audio engineer, software or AI developer, logistics pro, photographer, social media storyteller, or grant writer, we could use you. Let's bring The Divine Hand to life, together. We have both remote pre-build roles and on-Playa build or crew positions for Burning Man 2026 and the touring installation that follows. Tell us how you'd like to contribute and your availability, drop us a line using the form below and we'll be in touch with next steps.</p>
-    </div>
-  </section>
-
-  <section class="ga-section ga-contact-section" id="contact">
-    <div class="ga-contact-wrap">
-      <div class="ga-contact-intro">
-        <h2 class="ga-h2 ga-h2-left">Get in touch!</h2>
-        <p class="ga-lead ga-lead-left">We would love to hear from you...</p>
-      </div>
-      <div class="ga-contact-card">
-        <form class="ga-form" action="https://formsubmit.co/8fcbc6a37cef2fbfd9ad69df98ea4bc0" method="POST">
-          <div class="ga-form-row">
-            <label>First Name<input type="text" name="first" required></label>
-            <label>Last Name<input type="text" name="last" required></label>
-          </div>
-          <div class="ga-form-row">
-            <label>Email<input type="email" name="email" required></label>
-            <label>Subject<input type="text" name="subject"></label>
-          </div>
-          <label>Message<textarea name="message" rows="4" required></textarea></label>
-          <button type="submit" class="ga-send">Send</button>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <section class="ga-section" id="about">
-    <div class="ga-narrow">
-      <h2 class="ga-h2">About Gravity Assist Studio</h2>
-      <p>Gravity Assist is an interactive experience studio with a mission to create large-scale, interactive works that feel both larger than life and extremely personal. The studio blends structural engineering, fabrication, responsive lighting, sensor design, high tech magic, and sound to craft encounters that lift people. Like a gravitational slingshot, we move them toward wonder, reflection, and connection. Our vision is to carry those encounters beyond Burning Man to museums, immersive spaces, and sculpture parks across the globe.</p>
-    </div>
-  </section>
-
-  <footer class="ga-footer">
-    <div class="ga-container ga-footer-inner">
-      <img src="images/gravityassist/logo.png" alt="Gravity Assist Studio" class="ga-footer-logo">
-      <div class="ga-footer-text">
-        <p class="ga-footer-name">Gravity Assist Studio</p>
-        <p class="ga-footer-meta">Austin, Texas</p>
-      </div>
-      <p class="ga-footer-copy">&copy; 2026 Gravity Assist Studio</p>
-    </div>
-  </footer>
-
+<section class="about in" id="about">
+  <div>
+    <h2>About Us</h2>
+    <p>Gravity Assist is a custom software design and development studio. We bring 18+ years of experience from startups and Fortune 500 companies to your project.</p>
   </div>
+</section>
 
-  <script>
-    (function(){
-      var h=document.getElementById('gaHamburger');
-      var n=document.getElementById('gaNavLinks');
-      if(h&&n){h.addEventListener('click',function(){n.classList.toggle('open');h.classList.toggle('active');});}
-      document.querySelectorAll('#gaNavLinks a').forEach(function(a){
-        a.addEventListener('click',function(){n.classList.remove('open');h.classList.remove('active');});
-      });
-      var hdr=document.getElementById('gaHeader');
-      window.addEventListener('scroll',function(){
-        if(window.scrollY>8) hdr.classList.add('scrolled'); else hdr.classList.remove('scrolled');
-      });
-      var track=document.getElementById('gaCarouselTrack');
-      if(track){
-        var car=document.getElementById('gaCarousel');
-        var prev=car.querySelector('.ga-carousel-prev');
-        var next=car.querySelector('.ga-carousel-next');
-        function step(){var s=track.querySelector('.ga-carousel-slide');return s?s.getBoundingClientRect().width+18:track.clientWidth*0.8;}
-        prev.addEventListener('click',function(){track.scrollBy({left:-step(),behavior:'smooth'});});
-        next.addEventListener('click',function(){track.scrollBy({left:step(),behavior:'smooth'});});
+<section class="solutions in" id="solutions">
+  <h2>Solutions</h2>
+  <ul>
+    <li><a class="solution" href="maxperday" data-page="maxperday"><img class="solution-picture" src="cards/maxperday.png" width="1120" height="820" loading="lazy" alt="A week for three reps with a limit of 4 meetings a day, with the full days marked"><div><img class="solution-logo" src="logos/max-per-day.svg" width="64" height="64" alt=""><span><strong>Max Per Day</strong>Meeting limits for HubSpot teams</span></div></a></li>
+    <li><a class="solution" href="invoicethedeal" data-page="invoicethedeal"><img class="solution-picture" src="cards/invoicethedeal.png" width="1120" height="820" loading="lazy" alt="An invoice with its tax and total, and a button to create it"><div><img class="solution-logo" src="logos/invoice-the-deal.svg" width="64" height="64" alt=""><span><strong>Invoice the Deal</strong>Customer billing for HubSpot teams</span></div></a></li>
+    <li><a class="solution" href="correctcommission" data-page="correctcommission"><img class="solution-picture" src="cards/correctcommission.png" width="1120" height="820" loading="lazy" alt="One deal split between two reps, 60% and 40%"><div><img class="solution-logo" src="logos/correct-commission.svg" width="64" height="64" alt=""><span><strong>Correct Commission</strong>Earnings for HubSpot sales teams</span></div></a></li>
+  </ul>
+</section>
+
+<section class="contact in" id="contact">
+  <div>
+    <h2>Let's Talk About Your Project</h2>
+    <p>Send us a few lines about what you need.</p>
+  </div>
+  <!-- FormSubmit passes this on to our inbox. The code at the end of the address stands in for the email address.
+       Never use a formsubmit.co/el/ address here: that is a page to link to, and it drops messages from our forms.
+       _honey is a trap for spam: people never see it. -->
+  <form method="post" action="https://formsubmit.co/8fcbc6a37cef2fbfd9ad69df98ea4bc0">
+    <input type="hidden" name="_subject" value="Gravity Assist website: new message">
+    <input type="hidden" name="_next" value="https://gravityassist.studio/thanks">
+    <input type="hidden" name="product" value="Gravity Assist">
+    <input type="hidden" name="_template" value="table">
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label for="name">Name</label>
+    <input id="name" name="name" type="text" autocomplete="name" required>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    <label for="message">How can we help?</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+    <button class="button" type="submit">Get in Touch</button>
+    <p class="form-note" role="status"></p>
+  </form>
+</section>
+
+</main>
+<footer>
+  <div class="in foot-main">
+    <div class="foot-brand">
+      <a class="brand" href="#main"><img src="logo.png" width="48" height="48" alt="">Gravity Assist</a>
+      <p>Custom software design and development.</p>
+      <a class="foot-button" href="#contact">Get in Touch</a>
+    </div>
+    <nav aria-label="Footer: company">
+      <h2>Company</h2>
+      <a href="#services">What We Build</a>
+      <a href="#how">How We Work</a>
+      <a href="#about">About</a>
+    </nav>
+    <nav aria-label="Footer: solutions">
+      <h2>Solutions</h2>
+      <a href="maxperday" data-page="maxperday">Max Per Day</a>
+      <a href="invoicethedeal" data-page="invoicethedeal">Invoice the Deal</a>
+      <a href="correctcommission" data-page="correctcommission">Correct Commission</a>
+    </nav>
+  </div>
+  <div class="in foot-end">
+    <p>© 2026 Gravity Assist. HubSpot is a trademark of HubSpot, Inc. We are independent of HubSpot and not endorsed by it.</p>
+    <a href="#main"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>Back to Top</a>
+  </div>
+</footer>
+<script>
+// Draws the stars and one streak of light that swings past the planet and speeds up, then stops.
+// The path is a real flyby curve: a hyperbola with the planet's center as its focus.
+(() => {
+  const hero = document.getElementById("hero"), canvas = document.getElementById("sky"), planet = hero.querySelector(".planet");
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const RADIUS = 640 / 1500; // the planet's share of its picture
+  const BEND = 1.6, turn = Math.PI / 180;
+  let W, H, cx, cy, R, to, pass, nearest, from, frame = 0, began = 0;
+
+  const point = (a) => { const r = pass * R * (1 + BEND) / (1 + BEND * Math.cos(a)); return [cx + r * Math.cos(nearest + a), cy + r * Math.sin(nearest + a)]; };
+  const stars = Array.from({ length: 170 }, (_, i) => { const n = (k) => { const s = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return s - Math.floor(s); }; return [n(1), n(2), n(3)]; });
+
+  function size() {
+    const box = hero.getBoundingClientRect(), p = planet.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
+    W = box.width; H = box.height; R = p.width * RADIUS; cx = p.left - box.left + p.width / 2; cy = p.top - box.top + p.height / 2;
+    canvas.width = W * dpr; canvas.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    pass = 1.1; nearest = -140 * turn; from = -80 * turn;
+    for (to = 0; to < 1.9; to += 0.01) { const [x, y] = point(to); if (y < 100 || x > W * 0.93) break; }
+  }
+  function draw(t) {
+    ctx.clearRect(0, 0, W, H);
+    for (const [x, y, s] of stars) {
+      const X = x * W, Y = y * H;
+      if (Math.hypot(X - cx, Y - cy) < R * 1.06) continue;
+      ctx.globalAlpha = 0.25 + s * 0.6; ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(X, Y, 0.4 + s * s * 1.1, 0, 7); ctx.fill();
+    }
+    ctx.globalAlpha = 1; ctx.globalCompositeOperation = "lighter"; ctx.lineCap = "butt";
+    if (W < 640) { ctx.globalCompositeOperation = "source-over"; return; } // no clear room for the streak on a phone
+    const end = from + (to - from) * t, steps = 90, big = 0.7;
+    let last = point(from);
+    for (let i = 1; i <= steps; i++) {
+      const k = i / steps, next = point(from + (end - from) * k), power = k * (0.35 + 0.65 * t);
+      for (const [wide, alpha, color] of [[26, 0.05, "70,130,235"], [11, 0.12, "127,164,216"], [3.6, 0.95, "255,255,255"]]) {
+        ctx.strokeStyle = `rgba(${color},${alpha * power ** 1.6})`; ctx.lineWidth = Math.max(0.6, wide * big * power);
+        ctx.beginPath(); ctx.moveTo(...last); ctx.lineTo(...next); ctx.stroke();
       }
-    })();
-  </script>
-  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
-  <script>if(window.lucide)lucide.createIcons();</script>
+      last = next;
+    }
+    const [x, y] = last, glow = 46 * big * (0.4 + 0.6 * t), g = ctx.createRadialGradient(x, y, 0, x, y, glow);
+    g.addColorStop(0, "rgba(255,255,255,1)"); g.addColorStop(0.12, "rgba(255,240,205,0.95)"); g.addColorStop(0.3, "rgba(246,193,60,0.3)"); g.addColorStop(0.6, "rgba(246,193,60,0.07)"); g.addColorStop(1, "rgba(246,193,60,0)");
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, glow, 0, 7); ctx.fill();
+    ctx.globalCompositeOperation = "source-over";
+  }
+  function step(now) {
+    began ||= now;
+    const t = Math.min((now - began) / 2400, 1);
+    draw(0.12 + 0.88 * t ** 2.6); // slow at first, fastest at the end
+    if (t < 1) frame = requestAnimationFrame(step);
+  }
+  const start = () => { size(); draw(still ? 1 : 0.12); if (!still) frame = requestAnimationFrame(step); };
+  addEventListener("resize", () => { cancelAnimationFrame(frame); size(); draw(1); });
+  if (planet.complete) start(); else { planet.addEventListener("load", start, { once: true }); planet.addEventListener("error", start, { once: true }); }
+})();
+</script>
+<script>
+// The form sends only from the live site, so a preview on this Mac never sends a stray message.
+document.querySelector("form")?.addEventListener("submit", (event) => {
+  if (location.hostname === "gravityassist.studio") return;
+  event.preventDefault();
+  event.target.querySelector(".form-note").textContent = "This is a preview, so nothing was sent. The form sends from the live site.";
+});
+// The live site serves maxperday.html at /maxperday. Anywhere else, such as a file on this Mac, add the .html.
+if (location.hostname !== "gravityassist.studio") document.querySelectorAll("a[data-page]").forEach((a) => { a.href = a.dataset.page + ".html"; });
+</script>
 </body>
 </html>

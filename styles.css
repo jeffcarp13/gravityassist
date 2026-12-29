@@ -1,0 +1,168 @@
+@font-face { font-family: "Jost"; src: url("fonts/jost-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+/* Follows the founder's UI rules, summed up in website/GUIDANCE.md.
+   Four sizes: 36 (32 on phones), 24, 18, 16. Two weights: 400 and 600. Spacing in steps of 8, or 4 when tight. */
+:root {
+  /* 60% neutral */
+  --page: #f8fafc;
+  --card: #ffffff;
+  --line: #e2e8f0;
+  --ink: #0b0b0c;
+  --muted: #475569;
+  /* 30% supporting: Slate, the dark blue from docs/BRAND.md, and a pale tint of the brand blue */
+  --dark: #2d3e50;
+  --dark-field: #233140;
+  --dark-line: #566a7f;
+  --tint: #dbe6f5;
+  --blue: #7fa4d8;
+  --blue-deep: #2b5797;
+  --on-dark-muted: #c8c8cc;
+  /* A small accent: brand yellow, for the keyboard focus ring and skip link. Main buttons are white with blue words. */
+  --yellow: #f6c13c;
+
+  --h1: 2.25rem; --h2: 1.5rem; --h3: 1.125rem; --body: 1rem;
+  --edge: 64px;       /* the one left line that everything sits on, inside a panel */
+  --section: 80px;
+  --round-card: 16px; --round-button: 12px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 var(--body)/1.5 "Jost", "Futura", system-ui, sans-serif; }
+h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3 { font-weight: 600; text-wrap: balance; }
+h1 { font-size: var(--h1); line-height: 1.15; letter-spacing: -0.02em; }
+h2 { font-size: var(--h2); line-height: 1.2; letter-spacing: -0.01em; }
+h3 { font-size: var(--h3); line-height: 1.3; }
+p { max-width: 60ch; text-wrap: pretty; }
+
+/* Icons: one line style, 20 px. None on section headings. */
+.icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+h3, .trust li { display: flex; align-items: center; gap: 8px; }
+h3 .icon { color: var(--blue-deep); }
+.trust .icon { color: var(--blue); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 8px; }
+.hero :focus-visible { outline-color: var(--yellow); }
+main:focus { outline: none; }
+.skip { position: absolute; left: 16px; top: -80px; z-index: 9; background: var(--yellow); color: var(--ink); padding: 12px 16px; border-radius: var(--round-button); }
+.skip:focus { top: 16px; }
+
+.in { padding-inline: var(--edge); }
+
+/* First screen */
+.hero { position: relative; overflow: hidden; background: var(--dark); color: var(--card); min-height: clamp(336px, 50svh - 64px, 400px); --size: 900px; display: grid; grid-template-rows: auto 1fr; }
+.planet { position: absolute; width: var(--size); height: var(--size); max-width: none; mix-blend-mode: lighten; right: -410px; bottom: -570px; } /* only its edge shows, in the corner. Its picture is on black, which "lighten" hides */
+#sky { position: absolute; inset: 0; width: 100%; height: 100%; }
+header { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 16px; }
+header a { white-space: nowrap; display: inline-flex; align-items: center; min-height: 48px; text-decoration: none; }
+header nav { display: flex; align-items: center; gap: 32px; }
+header nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.brand { gap: 8px; font-size: var(--h3); font-weight: 600; }
+.brand img { width: 48px; height: 48px; margin-left: -8px; } /* the file has clear space around the mark */
+.button, header .nav-button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; gap: 8px; border-radius: var(--round-button); font-weight: 600; text-decoration: none; }
+header .nav-button { border: 1px solid rgb(255 255 255 / 0.6); }
+header .nav-button:hover { background: var(--card); color: var(--ink); text-decoration: none; }
+.button { background: var(--card); color: var(--blue-deep); }
+.button:hover { background: var(--tint); }
+.words { position: relative; align-self: center; padding-block: 8px 32px; }
+h1 span { display: block; }
+.words p { font-size: var(--h3); margin-block: 8px 24px; max-width: 60ch; }
+
+/* Trust strip */
+.trust { position: relative; color: var(--card); background: var(--dark); padding-block: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; }
+.trust p { color: var(--on-dark-muted); }
+.trust ul { flex: 1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+
+/* What we build */
+.services, .solutions { padding-block: var(--section); }
+.services ul { margin-top: 32px; display: grid; gap: 24px; }
+.services li { background: var(--card); border: 1px solid var(--line); border-radius: var(--round-card); overflow: hidden; padding-bottom: 24px; }
+.services img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: 24px; background: var(--dark); }
+.services h3, .services li p { padding-inline: 24px; }
+.services li p, .how li p { margin-top: 8px; color: var(--muted); }
+
+/* Solutions. The section follows the home page. The cards follow the product brand book, docs/BRAND.md on main,
+   and match "Your team might also like" in landing.css. Keep these colors and this font inside .solution. */
+.solutions ul { margin-top: 32px; display: grid; gap: 24px; }
+.solution { height: 100%; display: block; overflow: hidden; background: #ffffff; border: 1px solid #d3dce4; border-radius: 12px; color: #33475b; font-family: "Avenir Next", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; line-height: 1.4; text-decoration: none; }
+.solution:hover { background: #f5f8fa; }
+.solution-picture { display: block; width: 100%; height: auto; background: #2d3e50; }
+.solution div { display: flex; align-items: center; gap: 16px; padding: 24px; }
+.solution-logo { flex: none; } /* the 16px gap is the clear space the logo needs: a quarter of its width */
+.solution span { text-wrap: balance; }
+.solution strong { display: block; color: #2d3e50; font-size: 1.1875rem; line-height: 1.3; font-weight: 700; margin-bottom: 4px; }
+
+/* How we work */
+.how { background: var(--tint); padding-block: var(--section); }
+.how ol { counter-reset: s; display: grid; gap: 24px; margin-top: 32px; }
+.how li { counter-increment: s; background: var(--card); border-radius: var(--round-card); padding: 24px; }
+.how h3::after { content: counter(s); margin-left: auto; color: var(--muted); font-weight: 400; }
+
+/* About */
+.about { color: var(--card); background: var(--dark) url("planet.jpg") no-repeat; background-blend-mode: lighten; background-size: auto 200%; background-position: calc(100% + 304px) 22%; padding-block: calc(var(--section) + 16px); }
+.about div { max-width: 448px; }
+.about p { margin-top: 12px; }
+
+/* Contact */
+.contact { color-scheme: dark; background: var(--dark); color: var(--card); padding-block: var(--section); display: grid; gap: 32px 64px; }
+.contact :focus-visible { outline-color: var(--yellow); }
+.contact div p { margin-top: 12px; color: var(--on-dark-muted); }
+form { display: grid; max-width: 560px; }
+label { font-weight: 600; margin-bottom: 8px; }
+input, textarea { font: inherit; color: var(--card); background: var(--dark-field); border: 1px solid #93a3b3; border-radius: var(--round-button); min-height: 48px; padding: 12px 16px; margin-bottom: 24px; width: 100%; }
+textarea { min-height: 144px; resize: vertical; }
+form .button { justify-self: start; border: 0; font-family: inherit; font-size: inherit; cursor: pointer; }
+.form-note { margin-top: 12px; color: var(--on-dark-muted); }
+.form-note:empty { display: none; }
+
+/* The page people see after sending a message */
+.sent { background: var(--dark); color: var(--card); }
+.sent :focus-visible { outline-color: var(--yellow); }
+.sent main { min-height: 100vh; min-height: 100svh; display: grid; align-content: center; justify-items: start; gap: 16px; padding-block: 48px; }
+.sent .brand { display: inline-flex; align-items: center; min-height: 48px; margin-bottom: 16px; text-decoration: none; }
+.sent .button { margin-top: 8px; }
+
+/* Footer: shares the contact section's color, so an inset line parts them */
+footer { position: relative; background: var(--dark); color: var(--on-dark-muted); }
+footer :focus-visible { outline-color: var(--yellow); }
+.foot-main { display: grid; gap: 40px 64px; padding-block: 64px 48px; }
+.foot-brand { display: grid; justify-items: start; gap: 8px; }
+footer .brand { color: var(--card); display: inline-flex; align-items: center; min-height: 48px; text-decoration: none; }
+.foot-button { display: inline-flex; align-items: center; min-height: 48px; margin-top: 16px; padding: 0 24px; border: 1px solid rgb(255 255 255 / 0.6); border-radius: var(--round-button); color: var(--card); font-weight: 600; text-decoration: none; }
+.foot-button:hover { background: var(--card); color: var(--ink); }
+footer nav { display: block; }
+footer nav h2 { font-size: var(--body); line-height: 1.5; letter-spacing: 0; color: var(--card); margin-bottom: 8px; }
+footer nav a, .foot-end a { display: flex; align-items: center; gap: 8px; min-height: 48px; text-decoration: none; }
+footer nav a { width: fit-content; }
+footer nav a:hover, .foot-end a:hover { color: var(--card); text-decoration: underline; text-underline-offset: 4px; }
+.foot-end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px; padding-block: 24px; position: relative; }
+.trust::before, footer::before, .foot-end::before { content: ""; position: absolute; top: 0; left: var(--edge); right: var(--edge); border-top: 1px solid var(--dark-line); }
+.foot-end p { max-width: 72ch; }
+
+@media (min-width: 40rem) { .services ul, .how ol { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 40rem) { .foot-main { grid-template-columns: 2fr 1fr 1fr; } }
+@media (min-width: 56rem) {
+  .contact { grid-template-columns: 1fr 1fr; }
+  .solutions ul { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 68rem) { .services ul, .how ol { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 67.99rem) { :root { --edge: 32px; --section: 64px; } }
+@media (max-width: 67.99rem) {
+  header nav { gap: 24px; }
+  .hero { --size: 600px; } .planet { right: -230px; bottom: -340px; }
+  .words p { max-width: 32ch; }
+}
+@media (max-width: 55.99rem) { header nav { gap: 16px; } }
+@media (max-width: 47.99rem) {
+  :root { --h1: 2rem; --edge: 24px; --section: 48px; }
+  header nav a:not(.nav-button) { display: none; }
+  header .nav-button { padding: 0 16px; }
+  .hero { --size: 420px; min-height: 0; } .planet { right: -250px; bottom: -270px; }
+  .words { padding-block: 8px 24px; }
+  .trust ul { flex: 1 0 100%; justify-content: flex-start; }
+  .about { background-size: auto 416px; background-position: calc(100% + 144px) calc(100% + 144px); padding-bottom: 272px; }
+}
+@media (max-width: 21.99rem) { header .nav-button { display: none; } } /* the main button is right below it */
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
