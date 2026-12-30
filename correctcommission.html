@@ -151,13 +151,12 @@ document.querySelector("form")?.addEventListener("submit", (event) => {
 });
 // The live site serves maxperday.html at /maxperday. Anywhere else, such as a file on this Mac, add the .html.
 if (location.hostname !== "gravityassist.studio") document.querySelectorAll("a[data-page]").forEach((a) => { a.href = a.dataset.page + ".html"; });
-// Someone who came from /maxperday?from=forum takes that tag along to the app. Only plain tags, never personal details.
-const cameFrom = new URLSearchParams(location.search).get("from");
-if (/^[a-z0-9-]{1,40}$/i.test(cameFrom || "")) document.querySelectorAll('a.button[href^="https://"][href*=".gravityassist.studio/"]').forEach((a) => {
-  const link = new URL(a.href);
-  link.searchParams.set("from", cameFrom);
-  a.href = link;
-});
+// Takes the ?from= tag along to the app. Only plain tags, never personal details.
+const tag = new URLSearchParams(location.search).get("from") || "";
+const cameFrom = /^[a-z0-9-]{1,40}$/i.test(tag) ? tag : "";
+const appButtons = document.querySelectorAll('a.button[href^="https://"][href*=".gravityassist.studio/"]');
+const passOn = (name, value) => value && appButtons.forEach((a) => { const link = new URL(a.href); link.searchParams.set(name, value); a.href = link; });
+passOn("from", cameFrom);
 </script>
 </body>
 </html>

@@ -14,7 +14,7 @@
 <header class="top"><div class="wrap">
 <a class="brand" href="#main"><img src="logos/max-per-day.svg" alt="" width="36" height="36">Max Per Day</a>
 <nav aria-label="On this page"><a href="#benefits">Benefits</a><a href="#how">How it works</a><a href="#price">Price</a><a href="#questions">Questions</a></nav>
-<a class="button outline" href="#start">Connect HubSpot</a>
+<a class="button outline" href="https://maxperday.gravityassist.studio/">Connect HubSpot</a>
 </div></header>
 <main id="main">
 <section class="hero">
@@ -22,8 +22,8 @@
 <p class="what">Meeting limits for HubSpot teams</p>
 <h1>Stop days with too many meetings</h1>
 <p class="lead">Set how many meetings each rep takes in a day or a week. When someone is full, visitors are offered the next open day or person.</p>
-<a class="button" id="first" href="#start">Connect HubSpot</a>
-<ul class="badges"><li>Counts every booked meeting</li><li>$79 a month for the team</li><li>HubSpot Professional and Enterprise</li></ul>
+<a class="button" id="first" href="https://maxperday.gravityassist.studio/">Connect HubSpot</a>
+<ul class="badges"><li>Counts every booked meeting</li><li><s>$79 a month</s><span class="unseen">, crossed out. Now:</span> <b>Free to Try</b></li><li>HubSpot Professional and Enterprise</li></ul>
 </div>
 <div class="stage">
 <div class="side left" aria-hidden="true"><div class="screen app"><div class="appbar"><img src="logos/max-per-day.svg" alt="" width="28" height="28"><b>Max Per Day</b></div><div class="inside"><p class="screen-title">Wednesday</p><ul class="rows"><li><b>Alex Rivera</b><span class="load">4 of 4 <span class="places" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span></li><li><b>Blair Chen</b><span class="load">2 of 4 <span class="places" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></span></li><li><b>Casey Okafor</b><span class="load">3 of 4 <span class="places" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></span></li></ul></div></div></div>
@@ -59,10 +59,11 @@
 <section class="section" id="price"><div class="wrap">
 <h2>One plan, one price</h2>
 <div class="plan">
-<p class="price">$79 <span>a month</span></p>
+<p class="price"><s>$79</s> <span>a month</span><span class="unseen">, crossed out. Now:</span></p>
+<p class="free">Free to Try</p>
 <p>For a team of <strong>up to 20 people</strong></p>
 <ul><li>Daily and weekly limits</li><li>Shared pages that skip full reps</li><li>A warning when an old link goes over</li><li>Before and after results</li></ul>
-<a class="button" href="#start">Connect HubSpot</a>
+<a class="button" href="https://maxperday.gravityassist.studio/">Connect HubSpot</a>
 </div>
 </div></section>
 <section class="section band" id="questions"><div class="wrap">
@@ -77,8 +78,8 @@
 <section class="last" id="start"><div class="wrap">
 <h2>See last month's overbooked days</h2>
 <p>Connect HubSpot and we show them beside the limit you choose. You decide when to share the new links.</p>
-<!-- Owner: set by MARKETPLACE in website/copy-product-pages.mjs. It goes to the form below until the app is listed. -->
-<a class="button" href="#contact">Connect HubSpot</a>
+<!-- Owner: set by SIGN_UP in website/copy-product-pages.mjs. It goes to the form below until the app is live. -->
+<a class="button" href="https://maxperday.gravityassist.studio/">Connect HubSpot</a>
 </div></section>
 <section class="section also"><div class="wrap">
 <h2>Your team might also like</h2>
@@ -114,10 +115,10 @@
 </div></section>
 </main>
 <footer><div class="wrap small soft">
-<nav aria-label="Legal and help"><a href="#contact">Contact</a><a href="privacy" data-page="privacy">Privacy</a><a href="terms" data-page="terms">Terms</a><a href="security" data-page="security">Security</a></nav>
+<nav aria-label="Legal and help"><a href="#contact">Contact</a><a href="https://maxperday.gravityassist.studio/setup-guide">Help</a><a href="privacy" data-page="privacy">Privacy</a><a href="terms" data-page="terms">Terms</a><a href="security" data-page="security">Security</a></nav>
 <p>Max Per Day is made by <a href="./" data-page="index">Gravity Assist</a>. It is independent of HubSpot, Inc., and is not endorsed, sponsored or approved by HubSpot, Inc. HubSpot is a trademark of HubSpot, Inc.</p>
 </div></footer>
-<aside class="follow" id="follow" aria-label="Get started" hidden><p>Set a max for every rep on your team.</p><a class="button" href="#start">Connect HubSpot</a></aside>
+<aside class="follow" id="follow" aria-label="Get started" hidden><p>Set a max for every rep on your team.</p><a class="button" href="https://maxperday.gravityassist.studio/">Connect HubSpot</a></aside>
 <script>
 // The bar at the bottom shows only while no other main button is in view.
 const seen = new Set();
@@ -161,7 +162,8 @@ function draw() {
   document.getElementById("week").innerHTML = reps.map(([name], r) => `<tr><th scope="row">${name}</th>${plan[r].map((n) => {
     const over = !max && n > 4;
     const squares = Array.from({ length: Math.max(n, max) }, (_, i) => `<i class="${over && i > 3 ? "over" : i < n ? "on" : ""}"></i>`).join("");
-    return `<td data-over="${over}" data-full="${max > 0 && n >= max}"><div class="day"><b>${max ? `${n} of ${max}` : n}</b><span class="places" aria-hidden="true">${squares}</span></div></td>`;
+    const full = max > 0 && n >= max;
+    return `<td data-over="${over}" data-full="${full}"><div class="day"><b>${max ? `${n} of ${max}` : n}</b><span class="places" aria-hidden="true">${squares}</span>${full ? '<span class="full">FULL</span>' : ""}</div></td>`;
   }).join("")}</tr>`).join("");
   document.getElementById("result").textContent = max
     ? `With a limit of ${max}, ${moved} extra ${moved === 1 ? "meeting goes" : "meetings go"} to a rep with room that day.`
@@ -179,6 +181,12 @@ document.querySelector("form")?.addEventListener("submit", (event) => {
 });
 // The live site serves maxperday.html at /maxperday. Anywhere else, such as a file on this Mac, add the .html.
 if (location.hostname !== "gravityassist.studio") document.querySelectorAll("a[data-page]").forEach((a) => { a.href = a.dataset.page + ".html"; });
+// Takes the ?from= tag along to the app. Only plain tags, never personal details.
+const tag = new URLSearchParams(location.search).get("from") || "";
+const cameFrom = /^[a-z0-9-]{1,40}$/i.test(tag) ? tag : "";
+const appButtons = document.querySelectorAll('a.button[href^="https://"][href*=".gravityassist.studio/"]');
+const passOn = (name, value) => value && appButtons.forEach((a) => { const link = new URL(a.href); link.searchParams.set(name, value); a.href = link; });
+passOn("from", cameFrom);
 </script>
 </body>
 </html>
