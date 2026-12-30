@@ -23,7 +23,7 @@
 <h1>Turn won deals into invoices your bookkeeper can edit</h1>
 <p class="lead">We prepare a real QuickBooks Online invoice from each won HubSpot deal. You approve it, QuickBooks works out the sales tax, and your bookkeeper can still change it.</p>
 <a class="button" id="first" href="#start">Connect HubSpot</a>
-<ul class="badges"><li>You approve every invoice</li><li>$49 a month</li><li>Works with QuickBooks Online</li></ul>
+<ul class="badges"><li>You approve every invoice</li><li><s>$49 a month</s><span class="unseen">, crossed out. Now:</span> <b>Free to Try</b></li><li>Works with QuickBooks Online</li></ul>
 </div>
 <div class="stage">
 <div class="side left" aria-hidden="true"><div class="screen app"><div class="appbar"><img src="logos/invoice-the-deal.svg" alt="" width="28" height="28"><b>Invoice the Deal</b></div><div class="inside"><p class="screen-title">Ready to invoice</p><ul class="rows"><li><span>Northwind Kitchens website</span><b>$2,400.00</b></li><li><span>Pinecrest Realty refresh</span><b>$2,519.96</b></li><li><span>Oak &amp; Iron workshop</span><b>$1,097.00</b></li><li><span>Juniper Legal hours</span><b>$412.50</b></li></ul></div></div></div>
@@ -69,7 +69,8 @@
 <section class="section" id="price"><div class="wrap">
 <h2>One plan, one price</h2>
 <div class="plan">
-<p class="price">$49 <span>a month</span></p>
+<p class="price"><s>$49</s> <span>a month</span><span class="unseen">, crossed out. Now:</span></p>
+<p class="free">Free to Try</p>
 <p>For <strong>one QuickBooks Online company</strong></p>
 <ul><li>Invoices prepared from won deals</li><li>The reason for each customer match</li><li>Payment status on the HubSpot deal</li><li>A log of what happened, in plain words</li></ul>
 <a class="button" href="#start">Connect HubSpot</a>
@@ -88,7 +89,7 @@
 <section class="last" id="start"><div class="wrap">
 <h2>Check your first invoice</h2>
 <p>Connect HubSpot and QuickBooks Online, then open a deal you have won. You decide if the invoice is created.</p>
-<!-- Owner: set by MARKETPLACE in website/copy-product-pages.mjs. It goes to the form below until the app is listed. -->
+<!-- Owner: set by SIGN_UP in website/copy-product-pages.mjs. It goes to the form below until the app is live. -->
 <a class="button" href="#contact">Connect HubSpot</a>
 </div></section>
 <section class="section also"><div class="wrap">
@@ -175,6 +176,12 @@ document.querySelector("form")?.addEventListener("submit", (event) => {
 });
 // The live site serves maxperday.html at /maxperday. Anywhere else, such as a file on this Mac, add the .html.
 if (location.hostname !== "gravityassist.studio") document.querySelectorAll("a[data-page]").forEach((a) => { a.href = a.dataset.page + ".html"; });
+// Takes the ?from= tag along to the app. Only plain tags, never personal details.
+const tag = new URLSearchParams(location.search).get("from") || "";
+const cameFrom = /^[a-z0-9-]{1,40}$/i.test(tag) ? tag : "";
+const appButtons = document.querySelectorAll('a.button[href^="https://"][href*=".gravityassist.studio/"]');
+const passOn = (name, value) => value && appButtons.forEach((a) => { const link = new URL(a.href); link.searchParams.set(name, value); a.href = link; });
+passOn("from", cameFrom);
 </script>
 </body>
 </html>
