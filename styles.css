@@ -71,7 +71,8 @@ h1 span { display: block; }
 /* Trust strip */
 .trust { position: relative; color: var(--card); background: var(--dark); padding-block: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; }
 .trust p { color: var(--on-dark-muted); }
-.trust ul { flex: 1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+.trust ul { flex: 1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; }
+.trust li { white-space: nowrap; }
 
 /* What we build */
 .services, .solutions { padding-block: var(--section); }
@@ -151,7 +152,11 @@ footer nav a:hover, .foot-end a:hover { color: var(--card); text-decoration: und
   header nav { gap: 24px; }
   .hero { --size: 600px; } .planet { right: -230px; bottom: -340px; }
   .words p { max-width: 32ch; }
+  .trust ul { flex: 1 0 100%; }
 }
+/* Too narrow for one row: even columns, so every name lines up */
+@media (max-width: 53.99rem) { .trust ul { display: grid; grid-template-columns: repeat(4, auto); } }
+@media (max-width: 39.99rem) { .trust ul { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 55.99rem) { header nav { gap: 16px; } }
 @media (max-width: 47.99rem) {
   :root { --h1: 2rem; --edge: 24px; --section: 48px; }
@@ -159,7 +164,6 @@ footer nav a:hover, .foot-end a:hover { color: var(--card); text-decoration: und
   header .nav-button { padding: 0 16px; }
   .hero { --size: 420px; min-height: 0; } .planet { right: -250px; bottom: -270px; }
   .words { padding-block: 8px 24px; }
-  .trust ul { flex: 1 0 100%; justify-content: flex-start; }
   .about { background-size: auto 416px; background-position: calc(100% + 144px) calc(100% + 144px); padding-bottom: 272px; }
 }
 @media (max-width: 21.99rem) { header .nav-button { display: none; } } /* the main button is right below it */
