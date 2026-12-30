@@ -157,6 +157,17 @@ const cameFrom = /^[a-z0-9-]{1,40}$/i.test(tag) ? tag : "";
 const appButtons = document.querySelectorAll('a.button[href^="https://"][href*=".gravityassist.studio/"]');
 const passOn = (name, value) => value && appButtons.forEach((a) => { const link = new URL(a.href); link.searchParams.set(name, value); a.href = link; });
 passOn("from", cameFrom);
+
+// Counts this visit and presses of the app buttons, with a random code kept only while the page is open. No cookies.
+try {
+  if (location.hostname === "gravityassist.studio" && appButtons.length) {
+    const visit = crypto.randomUUID();
+    const count = (n) => { try { navigator.sendBeacon("https://correctcommission.gravityassist.studio/api/visit", JSON.stringify({ n, v: visit, s: cameFrom })); } catch {} };
+    passOn("v", visit);
+    count("landing_view");
+    appButtons.forEach((a) => a.addEventListener("click", () => count("landing_click")));
+  }
+} catch {}
 </script>
 </body>
 </html>
