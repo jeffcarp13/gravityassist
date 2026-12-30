@@ -56,6 +56,7 @@ a { color: var(--accent); text-underline-offset: 3px; }
 .button:hover { background: var(--orange-strong); }
 .button.outline { min-height: 44px; padding: 0 24px; font-size: 1rem; background: transparent; color: var(--text); border: 1px solid var(--line-strong); }
 .button.outline:hover { background: var(--band); }
+.button.soon, .button.soon:hover { border: 0; background: #e3e7ec; color: #55616f; font-family: inherit; cursor: not-allowed; }
 
 .hero { padding-top: 80px; text-align: center; }
 .hero .wrap { display: grid; justify-items: center; }
