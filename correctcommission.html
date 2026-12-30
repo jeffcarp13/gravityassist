@@ -14,7 +14,7 @@
 <header class="top"><div class="wrap">
 <a class="brand" href="#main"><img src="logos/correct-commission.svg" alt="" width="36" height="36">Correct Commission</a>
 <nav aria-label="On this page"><a href="#benefits">Benefits</a><a href="#how">How it works</a><a href="#price">Price</a><a href="#questions">Questions</a></nav>
-<a class="button outline" href="#start">Connect HubSpot</a>
+<a class="button outline" href="https://correctcommission.gravityassist.studio/">Connect HubSpot</a>
 </div></header>
 <main id="main">
 <section class="hero">
@@ -22,7 +22,7 @@
 <p class="what">Earnings for HubSpot sales teams</p>
 <h1>Commission your reps can review line by line</h1>
 <p class="lead">We work out what each rep earned from your won HubSpot deals, and show the sum behind every amount. Once you approve a month, it never changes.</p>
-<a class="button" id="first" href="#start">Connect HubSpot</a>
+<a class="button" id="first" href="https://correctcommission.gravityassist.studio/">Connect HubSpot</a>
 <ul class="badges"><li>Every sum written out</li><li>Approved months never change</li><li>Up to 15 reps</li></ul>
 </div>
 <div class="stage">
@@ -52,10 +52,11 @@
 <section class="section" id="price"><div class="wrap">
 <h2>One plan, one price</h2>
 <div class="plan">
-<p class="price">$59 <span>a month</span></p>
+<p class="price"><s>$59</s> <span>a month</span><span class="unseen">, crossed out. Now:</span></p>
+<p class="free">Free to Try</p>
 <p>Flat, for <strong>up to 15 reps</strong></p>
 <ul><li>Statements with every sum shown</li><li>Shared deals and stepped rates</li><li>Approved months that cannot change</li><li>A file for payroll</li></ul>
-<a class="button" href="#start">Connect HubSpot</a>
+<a class="button" href="https://correctcommission.gravityassist.studio/">Connect HubSpot</a>
 </div>
 </div></section>
 <section class="section band" id="questions"><div class="wrap">
@@ -70,8 +71,8 @@
 <section class="last" id="start"><div class="wrap">
 <h2>Try it on last month</h2>
 <p>Connect HubSpot, enter your rates and compare the result with what you paid.</p>
-<!-- Owner: set by MARKETPLACE in website/copy-product-pages.mjs. It goes to the form below until the app is listed. -->
-<a class="button" href="#contact">Connect HubSpot</a>
+<!-- Owner: set by SIGN_UP in website/copy-product-pages.mjs. It goes to the form below until the app is live. -->
+<a class="button" href="https://correctcommission.gravityassist.studio/">Connect HubSpot</a>
 </div></section>
 <section class="section also"><div class="wrap">
 <h2>Your team might also like</h2>
@@ -110,7 +111,7 @@
 <nav aria-label="Legal and help"><a href="#contact">Contact</a></nav>
 <p>Correct Commission is made by <a href="./" data-page="index">Gravity Assist</a>. It is independent of HubSpot, Inc., and is not endorsed, sponsored or approved by HubSpot, Inc. HubSpot is a trademark of HubSpot, Inc.</p>
 </div></footer>
-<aside class="follow" id="follow" aria-label="Get started" hidden><p>Work out last month's commission.</p><a class="button" href="#start">Connect HubSpot</a></aside>
+<aside class="follow" id="follow" aria-label="Get started" hidden><p>Work out last month's commission.</p><a class="button" href="https://correctcommission.gravityassist.studio/">Connect HubSpot</a></aside>
 <script>
 // The bar at the bottom shows only while no other main button is in view.
 const seen = new Set();
@@ -150,6 +151,13 @@ document.querySelector("form")?.addEventListener("submit", (event) => {
 });
 // The live site serves maxperday.html at /maxperday. Anywhere else, such as a file on this Mac, add the .html.
 if (location.hostname !== "gravityassist.studio") document.querySelectorAll("a[data-page]").forEach((a) => { a.href = a.dataset.page + ".html"; });
+// Someone who came from /maxperday?from=forum takes that tag along to the app. Only plain tags, never personal details.
+const cameFrom = new URLSearchParams(location.search).get("from");
+if (/^[a-z0-9-]{1,40}$/i.test(cameFrom || "")) document.querySelectorAll('a.button[href^="https://"][href*=".gravityassist.studio/"]').forEach((a) => {
+  const link = new URL(a.href);
+  link.searchParams.set("from", cameFrom);
+  a.href = link;
+});
 </script>
 </body>
 </html>
