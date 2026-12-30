@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>
 // Older links and QR codes, such as /#support, belong to the page that used to be here. Send them to its new address.
-if (/^#(support|join|progress|vision|experience|inspiration|illusions)$/.test(location.hash)) location.replace("/thedivinehand/" + location.hash);
+if (/^#(support|join|progress|vision|experience|inspiration|illusions)$/.test(location.hash)) { window.leaving = true; location.replace("/thedivinehand/" + location.hash); }
 </script>
 <title>Gravity Assist | Pick up speed. Reach new heights.</title>
 <meta name="description" content="Gravity Assist designs and builds custom software that helps your business pick up speed and reach new heights.">
@@ -235,5 +235,6 @@ document.querySelector("form")?.addEventListener("submit", (event) => {
 // The live site serves maxperday.html at /maxperday. Anywhere else, such as a file on this Mac, add the .html.
 if (location.hostname !== "gravityassist.studio") document.querySelectorAll("a[data-page]").forEach((a) => { a.href = a.dataset.page + ".html"; });
 </script>
+<script src="count.js" data-count="home"></script>
 </body>
 </html>
