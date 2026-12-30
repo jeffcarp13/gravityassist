@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security | Gravity Assist</title>
+<meta name="description" content="How we look after your accounts in Max Per Day, Invoice the Deal and Correct Commission.">
+<meta name="theme-color" content="#2d3e50">
+<link rel="canonical" href="https://gravityassist.studio/security">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="legal">
+<!-- The one version for the website and all three apps. The apps link here and keep no copy. -->
+<header class="in"><a class="brand" href="./" data-page="index"><img src="logo.png" width="48" height="48" alt="">Gravity Assist</a>
+<nav aria-label="Legal pages"><a href="privacy" data-page="privacy">Privacy</a><a href="terms" data-page="terms">Terms</a><a href="security" data-page="security" aria-current="page">Security</a></nav></header>
+<main class="in">
+<h1>Security</h1>
+<p>How we look after your accounts in Max Per Day, Invoice the Deal and Correct Commission.</p>
+<p class="date">Last updated December 29, 2026</p>
+<h2>In Every App</h2><ul><li><strong>We never see your passwords.</strong> You approve access on HubSpot&rsquo;s and Intuit&rsquo;s own pages.</li><li><strong>Keys to your accounts are encrypted</strong> with AES-256-GCM. The encryption key is kept apart from the database.</li><li><strong>Each company sees only its own data.</strong> Our tests try to open one account&rsquo;s pages from another.</li><li><strong>The database is closed to the internet.</strong> Only our own servers can reach it.</li><li><strong>You can leave at any time.</strong> The keys to your accounts are deleted when you disconnect.</li></ul>
+<h2>In Each App</h2>
+<h3 id="max-per-day">Max Per Day</h3><ul><li>We do not store who books. Names, emails and answers go straight to HubSpot.</li><li>To save a booking, HubSpot needs our permission to add and update contacts. We use it for nothing else.</li><li>Requests from HubSpot are checked by signature, and refused after 5 minutes.</li></ul>
+<h3 id="invoice-the-deal">Invoice the Deal</h3><ul><li>In QuickBooks, we can add invoices and nothing more. There is no code that changes or deletes anything.</li><li>Intuit has one permission for all accounting data, so its approval page says more than we use.</li><li>In HubSpot, we read won deals, companies, contacts and line items. We write only to fields of our own.</li></ul>
+<h3 id="correct-commission">Correct Commission</h3><ul><li>We can only read from HubSpot: deals, the list of reps and basic account details.</li><li>Each rep sees only their own statements. When a manager opens one, the history shows who and when.</li><li>An approved month cannot change. The app and the database both refuse it.</li><li>An emailed link opens one statement for 7 days. Anyone who has the link can open it. The manager can turn links off at once.</li><li>Emails and our logs hold no pay amounts.</li></ul>
+<h2>Report a Problem</h2><p>Found something? Tell us with our <a href="./#contact" data-page="index" data-hash="#contact">contact form</a>. We have no outside security certificate.</p>
+</main>
+<footer><div class="in foot-end">
+<p>© 2026 Gravity Assist. HubSpot is a trademark of HubSpot, Inc. QuickBooks is a trademark of Intuit Inc. We are independent of both and not endorsed by them.</p>
+<a href="./" data-page="index">Home</a>
+</div></footer>
+<script>
+// The live site serves pages without the .html. Anywhere else, such as a file on this Mac, add it.
+if (location.hostname !== "gravityassist.studio") document.querySelectorAll("a[data-page]").forEach((a) => { a.href = a.dataset.page + ".html" + (a.dataset.hash || ""); });
+</script>
+</body>
+</html>
