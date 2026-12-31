@@ -61,13 +61,13 @@ if (/^#(support|join|progress|vision|experience|inspiration|illusions)$/.test(lo
       <a href="#how">How We Work</a>
       <a href="#about">About</a>
       <a href="#solutions">Solutions</a>
-      <a class="nav-button" href="#contact">Get in Touch</a>
+      <a class="nav-button" href="#contact" data-press="home-top">Get in Touch</a>
     </nav>
   </header>
   <div class="in words">
     <h1><span>Pick up speed.</span> <span>Reach new heights.</span></h1>
     <p>We design and build custom software that helps your business grow.</p>
-    <a class="button" href="#contact">Get in Touch</a>
+    <a class="button" href="#contact" data-press="home-top">Get in Touch</a>
   </div>
 </section>
 
@@ -110,9 +110,9 @@ if (/^#(support|join|progress|vision|experience|inspiration|illusions)$/.test(lo
 <section class="solutions in" id="solutions">
   <h2>Solutions</h2>
   <ul>
-    <li><a class="solution" href="maxperday" data-page="maxperday"><img class="solution-picture" src="cards/maxperday.png" width="1120" height="820" loading="lazy" alt="A week for three reps with a limit of 4 meetings a day, with the full days marked"><div><img class="solution-logo" src="logos/max-per-day.svg" width="64" height="64" alt=""><span><strong>Max Per Day</strong>Meeting limits for HubSpot teams</span></div></a></li>
-    <li><a class="solution" href="invoicethedeal" data-page="invoicethedeal"><img class="solution-picture" src="cards/invoicethedeal.png" width="1120" height="820" loading="lazy" alt="An invoice with its tax and total, and a button to create it"><div><img class="solution-logo" src="logos/invoice-the-deal.svg" width="64" height="64" alt=""><span><strong>Invoice the Deal</strong>Customer billing for HubSpot teams</span></div></a></li>
-    <li><a class="solution" href="correctcommission" data-page="correctcommission"><img class="solution-picture" src="cards/correctcommission.png" width="1120" height="820" loading="lazy" alt="One deal split between two reps, 60% and 40%"><div><img class="solution-logo" src="logos/correct-commission.svg" width="64" height="64" alt=""><span><strong>Correct Commission</strong>Earnings for HubSpot sales teams</span></div></a></li>
+    <li><a class="solution" data-press="card-maxperday" href="maxperday" data-page="maxperday"><img class="solution-picture" src="cards/maxperday.png" width="1120" height="820" loading="lazy" alt="A week for three reps with a limit of 4 meetings a day, with the full days marked"><div><img class="solution-logo" src="logos/max-per-day.svg" width="64" height="64" alt=""><span><strong>Max Per Day</strong>Meeting limits for HubSpot teams</span></div></a></li>
+    <li><a class="solution" data-press="card-invoicethedeal" href="invoicethedeal" data-page="invoicethedeal"><img class="solution-picture" src="cards/invoicethedeal.png" width="1120" height="820" loading="lazy" alt="An invoice with its tax and total, and a button to create it"><div><img class="solution-logo" src="logos/invoice-the-deal.svg" width="64" height="64" alt=""><span><strong>Invoice the Deal</strong>Customer billing for HubSpot teams</span></div></a></li>
+    <li><a class="solution" data-press="card-correctcommission" href="correctcommission" data-page="correctcommission"><img class="solution-picture" src="cards/correctcommission.png" width="1120" height="820" loading="lazy" alt="One deal split between two reps, 60% and 40%"><div><img class="solution-logo" src="logos/correct-commission.svg" width="64" height="64" alt=""><span><strong>Correct Commission</strong>Earnings for HubSpot sales teams</span></div></a></li>
   </ul>
 </section>
 
@@ -124,7 +124,7 @@ if (/^#(support|join|progress|vision|experience|inspiration|illusions)$/.test(lo
   <!-- FormSubmit passes this on to our inbox. The code at the end of the address stands in for the email address.
        Never use a formsubmit.co/el/ address here: that is a page to link to, and it drops messages from our forms.
        _honey is a trap for spam: people never see it. -->
-  <form method="post" action="https://formsubmit.co/8fcbc6a37cef2fbfd9ad69df98ea4bc0">
+  <form data-press="home-send" method="post" action="https://formsubmit.co/8fcbc6a37cef2fbfd9ad69df98ea4bc0">
     <input type="hidden" name="_subject" value="Gravity Assist website: new message">
     <input type="hidden" name="_next" value="https://gravityassist.studio/thanks">
     <input type="hidden" name="product" value="Gravity Assist">

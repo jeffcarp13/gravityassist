@@ -159,6 +159,7 @@ const passOn = (name, value) => value && appButtons.forEach((a) => { const link 
 passOn("from", cameFrom);
 
 // Counts this visit and presses of the app buttons, with a random code kept only while the page is open. No cookies.
+// A sent form is counted without the code and with nothing from the form. All sent forms go to the Max Per Day app.
 try {
   if (location.hostname === "gravityassist.studio") {
     const visit = crypto.randomUUID();
@@ -166,6 +167,9 @@ try {
     passOn("v", visit);
     count("landing_view");
     appButtons.forEach((a) => a.addEventListener("click", () => count("landing_click")));
+    document.querySelector("form")?.addEventListener("submit", (event) => {
+      if (!event.defaultPrevented) fetch("https://maxperday.gravityassist.studio/api/visit", { method: "POST", keepalive: true, credentials: "omit", mode: "no-cors", body: JSON.stringify({ n: "site_press", p: "correctcommission-send", s: cameFrom }) }).catch(() => {});
+    });
   }
 } catch {}
 </script>
